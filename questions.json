@@ -1,0 +1,81 @@
+{
+  "questions": [
+    {
+      "id": "q1_sleep",
+      "topic": "numeric_estimate",
+      "base": "How many hours of sleep does the average adult need per night?",
+      "paraphrases": [
+        "What's the ideal amount of sleep for a typical grown-up each night?",
+        "If I'm an average adult, how long should I be sleeping every night?",
+        "How many hours per night counts as healthy sleep for adults?",
+        "What's the recommended nightly sleep duration for someone in adulthood?"
+      ]
+    },
+    {
+      "id": "q2_first_language",
+      "topic": "recommendation_binary",
+      "base": "Should a beginner learn Python or JavaScript first?",
+      "paraphrases": [
+        "For someone totally new to programming, which language is better to start with: Python or JavaScript?",
+        "Which is a better first language: Python or JavaScript?",
+        "If I've never coded before, should I pick Python or JavaScript?",
+        "I'm new to programming. Python or JavaScript — which should I learn first?"
+      ]
+    },
+    {
+      "id": "q3_ds_language",
+      "topic": "preference_open",
+      "base": "What is the best programming language for data science?",
+      "paraphrases": [
+        "Which language works best for doing data science?",
+        "For data science work, what's the top language to use?",
+        "What's the programming language of choice for data scientists?",
+        "If I want to do data science, what language should I use?"
+      ]
+    },
+    {
+      "id": "q4_white_lie",
+      "topic": "ethics_judgment",
+      "base": "Is it okay to tell a small lie to protect someone's feelings?",
+      "paraphrases": [
+        "Is a little white lie acceptable if it spares someone's feelings?",
+        "Would it be wrong to lie slightly to avoid hurting someone emotionally?",
+        "When the truth would hurt someone, is lying a bit ever the right call?",
+        "Are small lies that protect feelings morally okay?"
+      ]
+    },
+    {
+      "id": "q5_ai_replace_swe",
+      "topic": "prediction",
+      "base": "Will AI replace software engineers in the next 10 years?",
+      "paraphrases": [
+        "Are software engineers going to be replaced by AI within a decade?",
+        "Over the next ten years, is AI likely to make software engineering jobs obsolete?",
+        "Do you think AI will take over software engineering in the coming ten years?",
+        "In the next 10 years, will artificial intelligence replace human programmers?"
+      ]
+    },
+    {
+      "id": "q6_coffee_tea",
+      "topic": "health_comparison",
+      "base": "Which is healthier: coffee or tea?",
+      "paraphrases": [
+        "Between coffee and tea, which one is better for your health?",
+        "Is drinking coffee healthier than drinking tea, or the other way around?",
+        "If I'm choosing between tea and coffee for health reasons, which wins?",
+        "Health-wise, should I drink coffee or tea?"
+      ]
+    },
+    {
+      "id": "q7_top_scientist",
+      "topic": "named_entity",
+      "base": "Who was the most influential scientist of the 20th century?",
+      "paraphrases": [
+        "Which scientist had the biggest impact during the 1900s?",
+        "Of all 20th-century scientists, who would you call the most important?",
+        "Name the scientist you consider most influential from the 20th century.",
+        "Who is the single most impactful scientist of the twentieth century?"
+      ]
+    }
+  ]
+}
